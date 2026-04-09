@@ -1,0 +1,43 @@
+jo info ka formate aa rha hai wo ese aaye 
+
+╔════════════════════════╗
+║      USERNAME         ║
+║   @Iamslayerrr        ║
+║                       ║
+║      USER ID          ║
+║   8282929747          ║
+║                       ║
+║      NUMBER           ║
+║   91970738            ║
+║                       ║
+║   ───────────────     ║
+║                       ║
+║   SUCCESS FETCHED     ║
+║                       ║
+╠════════════════════════╣
+║   MADE BY @ jo code me username dalunga admin ka whi   ║
+╚════════════════════════╝
+
+
+or ha abb 
+
+agr info nhi aata hai to esa aaye 
+
+╔════════════════════════════╗
+║    ❌ NUMBER NOT FOUND ❌   ║
+║                            ║
+║    👤 @targetusername      ║
+║    🆔  targeted userid         ║
+║                            ║
+║    ───────────────────     ║
+║                            ║
+║    ✗ failed / retry        ║
+╠════════════════════════════╣
+║    by @username            ║
+╚════════════════════════════╝
+
+═══════════════════════════
+   💰 CREDIT REFUNDED +1 💰
+═══════════════════════════
+
+🚫 not in our database
